@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">倒数日</string>
+    <string name="app_subtitle">记录重要日期，到点自动提醒</string>
+    <string name="add_event">添加事件</string>
+    <string name="delete_event">删除</string>
+    <string name="event_deleted">事件已删除</string>
+    <string name="no_events">还没有事件，先添加一个吧</string>
+    <string name="event_name">事件名称</string>
+    <string name="choose_date">选择日期</string>
+    <string name="save_event">保存事件</string>
+    <string name="name_required">请输入事件名称</string>
+    <string name="date_required">请选择日期</string>
+    <string name="event_saved">事件已保存</string>
+    <string name="days_today">今天</string>
+    <string name="days_left">还剩 %1$d 天</string>
+    <string name="days_passed">已过去 %1$d 天</string>
+</resources>
